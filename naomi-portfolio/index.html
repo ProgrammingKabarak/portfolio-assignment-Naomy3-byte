@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Naomi Jepkogei — Software Developer and Business Information Technology student. Portfolio showcasing projects, skills, and experience in web and full-stack development." />
+  <meta name="author" content="Naomi Jepkogei" />
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="keywords" content="Naomi Jepkogei, portfolio, web developer, software developer, HTML, CSS, JavaScript, Kabarak University" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Naomi Jepkogei — Software Developer" />
+  <meta property="og:description" content="Portfolio of Naomi Jepkogei: web and full-stack projects built with real-world impact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/preview-portfolio.png" />
+
+  <title>Naomi Jepkogei — Software Developer &amp; Portfolio</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Naomi Jepkogei home">
+        <span class="brand-mark" aria-hidden="true">NJ</span>
+        <span class="brand-name">Naomi Jepkogei</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle dark and light mode">
+              <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+              <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HOME / HERO ===================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greeting" id="greeting">Hello, welcome</p>
+          <h1 class="hero-title">Hi, I'm <span class="accent">Naomi Jepkogei</span></h1>
+          <p class="hero-role">
+            <span class="typed" id="typed" aria-live="polite"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-message">
+            I am a young entrepreneur and developer. I run small businesses selling cakes and handbags,
+            and I build the websites and systems that keep them running. I love turning real business
+            problems into clean, working software.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+          <ul class="hero-socials" aria-label="Social links">
+            <li><a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener" aria-label="GitHub profile">GitHub</a></li>
+            <li><a href="#contact" aria-label="Email Naomi">Email</a></li>
+            <li><a href="assets/cv/Naomi_Jepkogei_CV.pdf" download aria-label="Download CV">Download CV</a></li>
+          </ul>
+        </div>
+        <div class="hero-figure">
+          <img src="assets/images/avatar.png" alt="Portrait avatar of Naomi Jepkogei" class="avatar" width="360" height="360" />
+          <span class="hero-badge" aria-hidden="true">Open to opportunities</span>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">01 — About</p>
+          <h2 class="section-title">A little about me</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p>
+              I am a Business Information Technology student at Kabarak University, and an entrepreneur at
+              heart. Before I wrote my first line of code, I was already running small businesses: baking
+              and selling cakes to order, and selling handbags to my community. Handling real customers,
+              orders, and stock is what pulled me into technology.
+            </p>
+            <p>
+              I taught myself to build the websites and simple systems my businesses needed, and I was
+              hooked. Since then I have grown from my first HTML page to building and deploying full
+              applications with authentication, databases, and payments. I bring a business owner's eye to
+              everything I build: it has to be clear, reliable, and genuinely useful to real people.
+            </p>
+            <dl class="about-facts">
+              <div><dt>Location</dt><dd>Nakuru, Kenya</dd></div>
+              <div><dt>Focus</dt><dd>Web Development &amp; E-commerce</dd></div>
+              <div><dt>Also</dt><dd>Small-business owner</dd></div>
+              <div><dt>Status</dt><dd>Open to internships</dd></div>
+            </dl>
+          </div>
+          <div class="about-cards">
+            <article class="info-card reveal">
+              <h3><span class="info-ic" aria-hidden="true">🎓</span> Education</h3>
+              <p>Diploma in Business Information Technology, Kabarak University, School of Business and Economics.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3><span class="info-ic" aria-hidden="true">🎯</span> Career aspiration</h3>
+              <p>To build technology and online stores that help small businesses in Kenya sell and grow, and to become a well-rounded full-stack developer.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3><span class="info-ic" aria-hidden="true">✦</span> Interests &amp; hobbies</h3>
+              <p>Baking and cake decorating, fashion and design, entrepreneurship, coding challenges, and mentoring other young people starting their first businesses.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">02 — Skills</p>
+          <h2 class="section-title">What I work with</h2>
+        </header>
+
+        <div class="skills-wrap">
+          <div class="skills-bars reveal">
+            <h3 class="skills-subhead">Core technologies</h3>
+            <ul class="bar-list">
+              <li class="bar-item">
+                <div class="bar-top"><span>HTML5</span><span class="bar-pct">95%</span></div>
+                <div class="bar-track"><div class="bar-fill" data-level="95"></div></div>
+              </li>
+              <li class="bar-item">
+                <div class="bar-top"><span>CSS3</span><span class="bar-pct">90%</span></div>
+                <div class="bar-track"><div class="bar-fill" data-level="90"></div></div>
+              </li>
+              <li class="bar-item">
+                <div class="bar-top"><span>JavaScript</span><span class="bar-pct">85%</span></div>
+                <div class="bar-track"><div class="bar-fill" data-level="85"></div></div>
+              </li>
+              <li class="bar-item">
+                <div class="bar-top"><span>React &amp; Next.js</span><span class="bar-pct">78%</span></div>
+                <div class="bar-track"><div class="bar-fill" data-level="78"></div></div>
+              </li>
+              <li class="bar-item">
+                <div class="bar-top"><span>Node.js &amp; Express</span><span class="bar-pct">75%</span></div>
+                <div class="bar-track"><div class="bar-fill" data-level="75"></div></div>
+              </li>
+              <li class="bar-item">
+                <div class="bar-top"><span>Databases (SQL &amp; Prisma)</span><span class="bar-pct">72%</span></div>
+                <div class="bar-track"><div class="bar-fill" data-level="72"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills-tools reveal">
+            <h3 class="skills-subhead">Tools &amp; foundations</h3>
+            <ul class="chip-grid">
+              <li class="chip"><span class="chip-ic" aria-hidden="true">⌥</span> Git &amp; GitHub</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">🐍</span> Python</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">🛍</span> E-commerce</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">▤</span> Responsive Design</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">◈</span> REST APIs</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">✎</span> UI / UX Basics</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">⚙</span> VS Code</li>
+              <li class="chip"><span class="chip-ic" aria-hidden="true">✦</span> Figma</li>
+            </ul>
+            <p class="skills-note">
+              I am comfortable across the stack, but I am strongest on the front end, where careful HTML,
+              CSS, and JavaScript turn a design into something people can actually use.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">03 — Projects</p>
+          <h2 class="section-title">Selected work</h2>
+          <p class="section-lead">Real products I have built, from online stores for my own businesses to a full land-verification platform. Use the filters to explore.</p>
+        </header>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">Business</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- LandGuard -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="assets/images/preview-landguard.png" alt="Screenshot of the LandGuard land verification platform landing page" loading="lazy" width="600" height="380" />
+              <span class="project-tag-badge">Featured</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">LandGuard</h3>
+              <p class="project-desc">
+                A secure land selling and ownership verification platform for Kenya. It verifies title
+                documents, runs a multi-stage government approval workflow, scores fraud risk with a
+                machine-learning model, and issues QR-verifiable digital title certificates.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React</li><li>Next.js</li><li>Node.js</li><li>Prisma</li><li>Python</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener" class="proj-link">Code</a>
+                <a href="#contact" class="proj-link proj-link-alt">Request demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Naomy's Handbags -->
+          <article class="project-card reveal" data-category="business">
+            <div class="project-media">
+              <img src="assets/images/preview-handbags.png" alt="Preview of the Naomy's Handbags online store" loading="lazy" width="600" height="380" />
+              <span class="project-tag-badge">My business</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Naomy's Handbags</h3>
+              <p class="project-desc">
+                An online store for my handbag business. Customers browse the catalogue, add bags to a
+                cart, and place an order. I built it to take my sales from social-media chats to a proper
+                storefront that runs itself.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>localStorage</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener" class="proj-link">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sweet Cravings -->
+          <article class="project-card reveal" data-category="business">
+            <div class="project-media">
+              <img src="assets/images/preview-cakes.png" alt="Preview of the Sweet Cravings cake ordering website" loading="lazy" width="600" height="380" />
+              <span class="project-tag-badge">My business</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Sweet Cravings</h3>
+              <p class="project-desc">
+                An ordering website for my home bakery. Visitors browse cakes by flavour and occasion and
+                place a custom order through a validated form. It grew directly out of the cakes I bake
+                and sell to order.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener" class="proj-link">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Shop Manager -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-media">
+              <img src="assets/images/preview-shopmanager.png" alt="Preview of the Shop Manager inventory and sales tracker" loading="lazy" width="600" height="380" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Shop Manager</h3>
+              <p class="project-desc">
+                A lightweight inventory and sales tracker I use to run my small businesses. It records
+                products, stock levels, and daily sales in the browser and flags items that are low or
+                out of stock, so nothing sells out unnoticed.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>localStorage</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener" class="proj-link">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Personal Portfolio -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-media">
+              <img src="assets/images/preview-portfolio.png" alt="Preview of this personal portfolio website" loading="lazy" width="600" height="380" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio</h3>
+              <p class="project-desc">
+                This website. A responsive, accessible portfolio built from scratch with semantic HTML5,
+                modern CSS, and vanilla JavaScript, including dark mode, scroll animations, project
+                filtering, and form validation. No frameworks used.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Naomy3-byte/portfolio" target="_blank" rel="noopener" class="proj-link">Code</a>
+                <a href="https://naomy3-byte.github.io/portfolio/" target="_blank" rel="noopener" class="proj-link proj-link-alt">Live demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESUME ===================== -->
+    <section class="section section-alt" id="resume">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">04 — Resume</p>
+          <h2 class="section-title">Experience &amp; education</h2>
+          <a href="assets/cv/Naomi_Jepkogei_CV.pdf" download class="btn btn-primary btn-download">
+            <span aria-hidden="true">⭳</span> Download CV (PDF)
+          </a>
+        </header>
+
+        <div class="resume-grid">
+          <div class="timeline reveal">
+            <h3 class="skills-subhead">Education</h3>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-date">2025 — Present</span>
+                <h4>Diploma in Business Information Technology</h4>
+                <p>Kabarak University, School of Business and Economics. Coursework in programming, web development, databases, and systems analysis.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2021 — 2024</span>
+                <h4>Kenya Certificate of Secondary Education</h4>
+                <p>Completed secondary education with a strong foundation in mathematics and the sciences.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline reveal">
+            <h3 class="skills-subhead">Certifications &amp; experience</h3>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-date">2025</span>
+                <h4>Markup and Scripting (Capstone)</h4>
+                <p>Designed and built a responsive portfolio and several web projects using HTML5, CSS3, and JavaScript.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Ongoing</span>
+                <h4>Founder — Naomy's Handbags &amp; Sweet Cravings</h4>
+                <p>Run two small businesses selling handbags and made-to-order cakes, handling customers, orders, stock, and the websites behind them.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2025</span>
+                <h4>Full-Stack Project: LandGuard</h4>
+                <p>Designed and developed a land verification platform with authentication, a fraud-scoring model, and payments.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">05 — Contact</p>
+          <h2 class="section-title">Let's work together</h2>
+          <p class="section-lead">Have a project, an opportunity, or a question? Send a message and I will get back to you.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="contact-list">
+              <li>
+                <span class="contact-ic" aria-hidden="true">✉</span>
+                <div><span class="contact-label">Email</span>
+                  <a href="mailto:naomi.jepkogei@example.com">naomi.jepkogei@example.com</a></div>
+              </li>
+              <li>
+                <span class="contact-ic" aria-hidden="true">⌥</span>
+                <div><span class="contact-label">GitHub</span>
+                  <a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener">github.com/Naomy3-byte</a></div>
+              </li>
+              <li>
+                <span class="contact-ic" aria-hidden="true">in</span>
+                <div><span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Connect with me</a></div>
+              </li>
+              <li>
+                <span class="contact-ic" aria-hidden="true">⌖</span>
+                <div><span class="contact-label">Location</span>
+                  <span>Nakuru, Kenya</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" aria-describedby="err-name" />
+              <span class="error-msg" id="err-name" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="err-email" />
+              <span class="error-msg" id="err-email" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" aria-describedby="err-subject" />
+              <span class="error-msg" id="err-subject" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-required="true" aria-describedby="err-message"></textarea>
+              <span class="error-msg" id="err-message" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">NJ</span>
+        <p>Building useful, well-crafted software, one project at a time.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <ul class="footer-socials" aria-label="Social media links">
+        <li><a href="https://github.com/Naomy3-byte" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="mailto:naomi.jepkogei@example.com" aria-label="Email">Email</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Naomi Jepkogei. All rights reserved.</p>
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" title="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
